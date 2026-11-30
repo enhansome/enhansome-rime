@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "KyleBing",
             "repo": "rime-wubi86-jidian",
-            "stars": 1710,
+            "stars": 1711,
             "topics": [
               "android",
               "ggtt",
@@ -48,7 +48,7 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-10-26T12:28:27Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "SivanLaai",
             "repo": "rime-pure",
             "stars": 1151,
@@ -151,7 +151,7 @@
             "id": 247484607,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-11-29T03:50:17Z",
+            "last_commit": "2026-11-30T11:01:28Z",
             "open_issues": 1,
             "owner": "xkinput",
             "repo": "KeyTao",
@@ -310,7 +310,7 @@
             "id": 342135737,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T07:46:37Z",
+            "last_commit": "2026-11-30T01:42:15Z",
             "open_issues": 1,
             "owner": "pingshunhuangalex",
             "repo": "rime-keydo",
@@ -1289,7 +1289,7 @@
             "id": 910720431,
             "language": "Lua",
             "license": null,
-            "last_commit": "2026-11-28T01:32:51Z",
+            "last_commit": "2026-11-30T19:40:47Z",
             "open_issues": 0,
             "owner": "chenlin014",
             "repo": "rime-siyuan",
@@ -3777,7 +3777,7 @@
                 "open_issues": 12,
                 "owner": "rime",
                 "repo": "rime-cantonese",
-                "stars": 699,
+                "stars": 700,
                 "topics": [
                   "cantonese",
                   "cantonese-dictionary",
@@ -5677,7 +5677,7 @@
             "open_issues": 18,
             "owner": "iDvel",
             "repo": "rime-ice",
-            "stars": 20435,
+            "stars": 20455,
             "topics": [
               "rime",
               "rime-config",
@@ -5701,11 +5701,11 @@
             "id": 811705988,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T04:05:11Z",
+            "last_commit": "2026-11-30T04:06:42Z",
             "open_issues": 5,
             "owner": "gaboolic",
             "repo": "rime-frost",
-            "stars": 3874,
+            "stars": 3881,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:54.998Z"
@@ -5726,7 +5726,7 @@
             "open_issues": 47,
             "owner": "ssnhd",
             "repo": "rime",
-            "stars": 3530,
+            "stars": 3529,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:54.998Z"
@@ -5743,11 +5743,11 @@
             "id": 748148497,
             "language": "Lua",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:23:42Z",
-            "open_issues": 10,
+            "last_commit": "2026-11-29T22:28:27Z",
+            "open_issues": 11,
             "owner": "gaboolic",
             "repo": "rime-shuangpin-fuzhuma",
-            "stars": 1083,
+            "stars": 1084,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:54.998Z"
@@ -5764,7 +5764,7 @@
             "id": 594648540,
             "language": "Lua",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T12:04:05Z",
+            "last_commit": "2026-11-30T14:08:25Z",
             "open_issues": 0,
             "owner": "rimeinn",
             "repo": "rime-moran",
@@ -5830,10 +5830,10 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2026-11-18T09:37:09Z",
-            "open_issues": 41,
+            "open_issues": 42,
             "owner": "gaboolic",
             "repo": "moqi-im-windows",
-            "stars": 409,
+            "stars": 410,
             "topics": [
               "input-method",
               "input-methods"
@@ -5920,11 +5920,11 @@
             "id": 1409383360,
             "language": "Swift",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T15:33:12Z",
-            "open_issues": 10,
+            "last_commit": "2026-11-30T09:16:41Z",
+            "open_issues": 8,
             "owner": "MicroZ-LLC",
             "repo": "AllInOneIME",
-            "stars": 52,
+            "stars": 59,
             "topics": [
               "ai",
               "ai-assistant",
@@ -6196,7 +6196,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:39:12.085Z",
+    "last_updated": "2026-11-30T22:19:58.944Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Rime IME schemata and configs | Rime 輸入方案和配置列表",
